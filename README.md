@@ -4,7 +4,7 @@
 
 Old World gives a creator a home on the web that they own. It combines a social-media-style update feed, long-form articles, a gallery, a community space for followers, email updates and an installable phone app, all in one small, self-hosted program. Readers don't need an account to look around. Followers can sign up by email to comment, like, and choose how often they hear from you.
 
-![The Old World home page](docs/images/home.webp)
+![The Old World home page](docs/images/home.webp?v=2)
 
 > "Old World" is a placeholder name. Everything you see (name, logo, colors, menu, text) is changed from the site's own back end, with no code needed. The [customization guide](docs/customizing.md) covers it all.
 
@@ -57,18 +57,18 @@ Old World gives a creator a home on the web that they own. It combines a social-
 
 | | |
 |---|---|
-| ![Feed](docs/images/feed.webp) | ![Article in the reading column](docs/images/article.webp) |
+| ![Feed](docs/images/feed.webp?v=2) | ![Article in the reading column](docs/images/article.webp?v=2) |
 | The feed with filters and timeline | An article in the pop-out reading column |
-| ![See It gallery](docs/images/see-it.webp) | ![Support page](docs/images/support.webp) |
+| ![See It gallery](docs/images/see-it.webp?v=2) | ![Support page](docs/images/support.webp?v=2) |
 | The See It gallery | The Support page with shop and product carousel |
-| ![Back end: posts](docs/images/admin-posts.webp) | ![Back end: colors](docs/images/admin-colors.webp) |
+| ![Back end: posts](docs/images/admin-posts.webp?v=2) | ![Back end: colors](docs/images/admin-colors.webp?v=2) |
 | The back end's post list | Change every color, with a live preview |
-| ![Back end: email template](docs/images/admin-email-template.webp) | ![Back end: analytics](docs/images/admin-analytics.webp) |
+| ![Back end: email template](docs/images/admin-email-template.webp?v=2) | ![Back end: analytics](docs/images/admin-analytics.webp?v=2) |
 | The email template editor | Privacy-friendly analytics |
 
 <p align="center">
-  <img src="docs/images/phone-home.webp" width="260" alt="On a phone">&nbsp;&nbsp;
-  <img src="docs/images/phone-menu.webp" width="260" alt="Phone menu">
+  <img src="docs/images/phone-home.webp?v=2" width="260" alt="On a phone">&nbsp;&nbsp;
+  <img src="docs/images/phone-menu.webp?v=2" width="260" alt="Phone menu">
 </p>
 
 ## Quick start (on your own computer)
