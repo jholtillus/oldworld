@@ -20,11 +20,11 @@ Most of Old World can be changed from the back end (`/admin`) without touching c
 
 | Card | What you can change |
 |---|---|
-| **Progress bar** | The label ("Progress towards Issue #1"), the percentage, and whether it's shown |
+| **Progress bar** | The label ("Progress towards launch"), the percentage, and whether it's shown |
 | **Header** | Header artwork (upload any wide image, at least 2,400 px across), its height and focal point, whether the logo and tagline appear over it, the **logo**, the **small logo**, logo alt text, **site title** and **tagline** |
 | **Profile shown next to posts** | Your name and profile picture beside each post |
 | **Countdown** | A bar under the menu counting down to a date (a launch, a crowdfunding campaign), with an optional button |
-| **Menu** | The dropdown button's label ("What is Old World?") and the gallery button's label ("Page Art") |
+| **Menu** | The dropdown button's label ("What is Old World?") and the gallery button's label ("See It") |
 | **Crowdfunding button** | The message shown while it's inactive, and the campaign link (adding a link activates the button) |
 | **Support the Project: shop** | Text above the shop button, the button text, the shop link, and the product carousel (it reads products from your shop automatically) |
 | **Support the Project: other support link** | An optional link such as Ko-fi, Patreon or PayPal |
@@ -71,7 +71,7 @@ The template ships with generated "Old World" placeholders in `public/img/`. Rep
 | `apple-touch-icon.png` | 180 × 180 | iPhone and iPad home-screen icon |
 | `icon-192.png`, `icon-512.png` | 192, 512 | Android and desktop app icons, notification icon, "Get the app" boxes |
 | `icon-maskable-512.png` | 512 × 512, full-bleed square | Android adaptive icon. Keep the important part inside the central 80% circle. |
-| `header-placeholder.svg` | any wide image | Default header art (or upload yours in Settings → Header) |
+| `header-placeholder.webp` | any wide image, about 2400 px wide | Default header art (or upload yours in Settings → Header) |
 | `demo/panel-*.svg` | | Art for the demo posts. Safe to delete once the demo posts are deleted. |
 
 **Tips**
@@ -96,7 +96,7 @@ const MENU = [
 ];
 ```
 
-- **Menu item kinds:** `dropdown` (a button with pages under it), `page` (opens a page in the reading column), `gallery` (opens the Page Art gallery), `crowdfunding` (the campaign button).
+- **Menu item kinds:** `dropdown` (a button with pages under it), `page` (opens a page in the reading column), `gallery` (opens the See It gallery), `crowdfunding` (the campaign button).
 - **Pages:** each `slug` refers to a page in the database. Add new pages to `DEFAULT_PAGES` in the same file, with a slug and title, and they're created on the next start. Their text is then edited in **Menu pages**.
 - **Renaming:** to rename a page, change its title in **Menu pages**; the menu follows. You don't need to change the slug, which only appears in links (`/#/page/the-story`).
 - **Removing a page:** take its slug out of `MENU` and `DEFAULT_PAGES`. The page itself stays in the database but is no longer shown.
@@ -126,14 +126,14 @@ Other text lives in:
 
 | File | What's in it |
 |---|---|
-| `public/css/site.css` | Layout and components: header, menu, feed, cards, timeline, columns, gallery, community, worn-edge buttons, phone layouts |
+| `public/css/site.css` | Layout and components: header, menu, feed, cards, timeline, columns, gallery, community, buttons, phone layouts |
 | `public/css/dark.css` | The dark palette (CSS variables) and dark-specific details |
 | `public/css/rich.css` | Article and page typography: drop caps, pull quotes, figures, columns |
 | `admin/css/admin.css` | The back end |
 
 **Colors are CSS variables.** For example `--bg`, `--text`, `--poppy` (the main accent), `--button`, `--progress`, `--video`, `--dispatch` and `--article`. They're set in `dark.css`. The back end's **Colors** page overrides them without editing files. The list of colors it shows is `THEME_VARS` in `src/content.js`; add a variable there to make it adjustable.
 
-**The worn-edge buttons** come from an SVG filter (`#rough`) in `public/index.html`, applied to a `::before` layer behind each button (search `site.css` for "Rough-edged buttons"). To get plain rectangular buttons, remove the `filter: url(#rough)` line.
+**Buttons** are plain rectangles. The colour sits in a `::before` layer behind each button and each kind of button sets its colour through `--rb` (search `site.css` for "Buttons: plain rectangles"). For rounded corners, change `border-radius: 0 !important` in that rule.
 
 **Phone layouts** are at `max-width: 860px` (timeline moves into the menu, tables stack) and `max-width: 1023px` (the menu becomes a ☰ button).
 
@@ -188,7 +188,7 @@ After editing the back end's editor (`editor/editor.js`), rebuild it with `npm r
 - [ ] **Settings:** menu labels, progress bar, post-type names, shop link and label
 - [ ] **Colors:** adjust to your art
 - [ ] **Menu pages:** write your pages, including **Support the Project** and **Privacy**
-- [ ] **Page gallery:** add your page art
+- [ ] **See It gallery:** add your images
 - [ ] **Feed posts:** delete the demo posts
 - [ ] **Email template:** header, colors, wording; send yourself a test
 - [ ] **Replace the icons** in `public/img/`, and update `public/site.webmanifest`

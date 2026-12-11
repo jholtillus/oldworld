@@ -34,7 +34,7 @@ CREATE INDEX IF NOT EXISTS push_subs_member ON push_subs (member_id);`);
 // What visitors can choose, and the author's own alerts.
 const VISITOR_TOPICS = {
   dispatch: 'New notes', video: 'New videos', article: 'New articles',
-  replies: 'Replies to my comments', announcements: 'Announcements (including when the book is ready)',
+  replies: 'Replies to my comments', announcements: 'Announcements (including when the project is ready)',
 };
 const ADMIN_TOPICS = {
   comments: 'New comments', reported: 'Reported comments', pending: 'Comments waiting for approval', followers: 'New followers', requests: 'Feature requests',

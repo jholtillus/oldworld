@@ -2,7 +2,7 @@
 //
 // Every uploaded image becomes:
 //   <id>.webp        full size, longest edge at most 3000px (used for full-screen viewing)
-//   <id>-1600.webp   medium, 1600px wide (feed, articles, page art on most screens)
+//   <id>-1600.webp   medium, 1600px wide (feed, articles, See It gallery on most screens)
 //   <id>-640.webp    small, 640px wide (phones, thumbnails, avatars)
 //   <id>-email.jpg   1200px JPEG (emails and social-media previews, which don't all support WebP)
 // Location and camera data (EXIF) are removed. Animated GIFs are kept as they are.

@@ -518,17 +518,17 @@
     });
   }
 
-  /* ---------------- Page gallery library ---------------- */
+  /* ---------------- See It gallery library ---------------- */
   async function galleryView() {
-    view.innerHTML = `<h1>Page gallery</h1><p class="sub">The large page art shown when visitors open "Page Art". Drag to reorder; the first image shows first.</p>
-      <div class="dropzone" id="gdz" tabindex="0" role="button"><strong>Drop page art here</strong> or click to choose files — high-resolution scans work best</div>
+    view.innerHTML = `<h1>See It gallery</h1><p class="sub">The large images shown when visitors open "See It". Drag to reorder; the first image shows first.</p>
+      <div class="dropzone" id="gdz" tabindex="0" role="button"><strong>Drop images here</strong> or click to choose files — high-resolution images work best</div>
       <input type="file" id="gfile" accept="image/*" multiple hidden>
       <div class="gal-admin" id="glist"></div>`;
     let items = await api('/admin/api/gallery');
     const list = $('#glist');
     let dragIdx = null;
     function render() {
-      list.innerHTML = items.length ? '' : '<div class="empty" style="grid-column:1/-1">No page art yet.</div>';
+      list.innerHTML = items.length ? '' : '<div class="empty" style="grid-column:1/-1">No images yet.</div>';
       items.forEach((it, i) => {
         const c = document.createElement('div');
         c.className = 'gal-card'; c.draggable = true;
@@ -662,7 +662,7 @@
         <div class="stat"><b>${count((s) => s.status === 'confirmed')}</b><span>Confirmed followers</span></div>
         <div class="stat"><b>${count((s) => s.status === 'confirmed' && s.daily)}</b><span>Any day a new post is made</span></div>
         <div class="stat"><b>${count((s) => s.status === 'confirmed' && s.weekly)}</b><span>Weekly update</span></div>
-        <div class="stat"><b>${count((s) => s.status === 'confirmed' && s.book)}</b><span>Only when the book is ready</span></div>
+        <div class="stat"><b>${count((s) => s.status === 'confirmed' && s.book)}</b><span>Only when the project is ready</span></div>
         <div class="stat muted"><b>${count((s) => s.status === 'pending')}</b><span>Waiting to confirm</span></div>
         <div class="stat muted"><b>${count((s) => s.status === 'unsubscribed')}</b><span>Unsubscribed</span></div>
       </div>
@@ -728,12 +728,12 @@
       </div>
 
       <div class="card"><h2>Write an announcement</h2>
-        <p class="hint" style="margin-top:-6px">For news that shouldn't wait for the digest, like the crowdfunding launch or the book going on sale.</p>
-        <div class="field"><label for="a-subject">Subject</label><input id="a-subject" maxlength="200" placeholder="e.g. Old World Issue #1 is now crowdfunding"></div>
+        <p class="hint" style="margin-top:-6px">For news that shouldn't wait for the digest, like the crowdfunding launch or the project's release.</p>
+        <div class="field"><label for="a-subject">Subject</label><input id="a-subject" maxlength="200" placeholder="e.g. Old World is now crowdfunding"></div>
         <div class="field"><div id="a-editor"></div></div>
         <div class="field"><label for="a-aud">Send to</label><select id="a-aud" style="max-width:420px">
           <option value="all">Everyone who follows (${st.audiences.all})</option>
-          <option value="book">"Only when the book is ready" followers (${st.audiences.book})</option>
+          <option value="book">"Only when the project is ready" followers (${st.audiences.book})</option>
           <option value="weekly">Weekly-update followers (${st.audiences.weekly})</option>
           <option value="daily">"Any day a new post is made" followers (${st.audiences.daily})</option></select></div>
         <label class="check" style="margin:4px 0 14px"><input type="checkbox" id="a-push"> Also send as an app notification (to devices that chose Announcements)</label>
@@ -823,7 +823,7 @@
     const rangeLabel = { 7: 'last 7 days', 30: 'last 30 days', 90: 'last 90 days', 365: 'last 12 months' }[r.days];
     const countryName = (() => { let dn = null; try { dn = new Intl.DisplayNames(undefined, { type: 'region' }); } catch {} return (c) => { try { return (dn && dn.of(c)) || c; } catch { return c; } }; })();
     const flag = (c) => (/^[A-Z]{2}$/.test(c) ? String.fromCodePoint(...[...c].map((ch) => 127397 + ch.charCodeAt(0))) : '');
-    const prettyPath = (p) => (p === '/' ? 'Home (Update Feed)' : p === '/community' ? 'Community' : p === '/gallery' ? 'Page Art gallery' : p.startsWith('/page/') ? `Page: ${p.slice(6).replace(/-/g, ' ')}` : p);
+    const prettyPath = (p) => (p === '/' ? 'Home (Update Feed)' : p === '/community' ? 'Community' : p === '/gallery' ? 'See It gallery' : p.startsWith('/page/') ? `Page: ${p.slice(6).replace(/-/g, ' ')}` : p);
     // A ranked list with a bar behind each row (one hue; the number is always written out).
     const list = (title, rows, { key = 'k', val = 'visitors', label = (x) => esc(x[key] || '—'), unit = 'visitors', note = '', empty = 'Nothing yet.' } = {}) => {
       const max = Math.max(1, ...rows.map((x) => x[val] || 0));
@@ -859,7 +859,7 @@
         ${list('Operating systems', r.systems)}
         ${list('Installed app or browser', r.app)}
         ${list('Update emails', r.campaigns, { val: 'views', unit: 'visits from each email', label: (x) => esc(x.k.replace(/^(daily|weekly)-/, (m, k) => `${k[0].toUpperCase()}${k.slice(1)} update, `).replace(/^announcement-/, 'Announcement: ').replace(/-/g, ' ')), empty: 'No visits from emails yet.' })}
-        ${list('Page Art viewed', r.gallery, { val: 'n', unit: 'times opened full screen' })}
+        ${list('See It gallery viewed', r.gallery, { val: 'n', unit: 'times opened full screen' })}
         ${list('Shop clicks', r.shop, { val: 'n', unit: 'clicks', empty: 'No shop clicks yet.' })}
         ${list('Follow sign-ups: where the box was opened', r.followFrom, { val: 'n', unit: 'sign-ups' })}
         ${list('Follow sign-ups: what they chose', r.followPrefs, { val: 'n', unit: 'confirmed followers' })}
@@ -1169,7 +1169,7 @@
       </div>
 
       <div class="card"><h2>Unused images</h2>
-        <p>Images that nothing on the site uses any more, for example from deleted posts, replaced header art or removed page art. Images from the last 24 hours are left alone in case they belong to a post you're still writing.</p>
+        <p>Images that nothing on the site uses any more, for example from deleted posts, replaced header art or removed gallery images. Images from the last 24 hours are left alone in case they belong to a post you're still writing.</p>
         ${st.unused.files ? `<details><summary>${st.unused.files} file${st.unused.files === 1 ? '' : 's'}, ${mb(st.unused.bytes)}</summary><ul class="filelist">${st.unused.list.map((f) => `<li>${esc(f.name)} <span class="muted">${mb(f.size)}</span></li>`).join('')}</ul></details>
           <div class="actions" style="margin-top:12px"><button class="btn danger" id="s-clean" type="button">Delete unused images</button></div>
           <p class="hint">Deleted images stay in the nightly backups for 14 days, so a mistake can be undone.</p>`
@@ -1468,7 +1468,7 @@
       <div class="card"><h2>Menu</h2>
         <div class="row">
           <div class="field"><label for="s-menu">Main dropdown button label</label><input id="s-menu" value="${esc(s.main_menu_label)}"></div>
-          <div class="field"><label for="s-gallabel">Page gallery button label</label><input id="s-gallabel" value="${esc(s.gallery_label)}"></div>
+          <div class="field"><label for="s-gallabel">See It button label</label><input id="s-gallabel" value="${esc(s.gallery_label)}"></div>
         </div>
         <div class="hint">The other menu labels are the page titles — edit them under <a href="#/pages">Menu pages</a>.</div>
       </div>
@@ -1562,7 +1562,7 @@
     $('#s-fy').addEventListener('input', updateHeaderPrev);
     $('#s-hh').addEventListener('input', (e) => { $('#s-hho').textContent = `${e.target.value}%`; });
     $('#s-hup').addEventListener('click', () => $('#s-hfile').click());
-    $('#s-hreset').addEventListener('click', () => { headerImage = '/img/header-placeholder.svg'; markDirty(); updateHeaderPrev(); });
+    $('#s-hreset').addEventListener('click', () => { headerImage = '/img/header-placeholder.webp'; markDirty(); updateHeaderPrev(); });
     $('#s-hfile').addEventListener('change', async (e) => {
       try { const [u] = await uploadFiles(e.target.files); headerImage = u.src; markDirty(); updateHeaderPrev(); } catch (err) { toast(err.message, true); }
     });

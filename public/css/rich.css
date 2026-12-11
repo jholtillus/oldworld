@@ -4,9 +4,9 @@
 .rich > * { margin-top: 0; }
 .rich p { margin: 0 0 1em; }
 .rich h2 { font: 400 32px/1.2 var(--display, Georgia, serif); margin: 1.5em 0 .5em; color: #2a2219; }
-.rich h3 { font: italic 400 25px/1.25 var(--serif, Georgia, serif); margin: 1.4em 0 .45em; color: #4f5e4a; }
+.rich h3 { font: italic 400 25px/1.25 var(--serif, Georgia, serif); margin: 1.4em 0 .45em; color: #2c4446; }
 .rich h4 { font: 400 19px/1.4 var(--sc, Georgia, serif); letter-spacing: .05em; color: #87493f; margin: 1.6em 0 .5em; }
-.rich a { color: #4f5e4a; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rich a { color: #2c4446; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .rich mark { background: #e6dcb4; color: inherit; padding: 0 .12em; }
 .rich ul, .rich ol { margin: 0 0 1em; padding-left: 1.3em; }
 .rich li { margin: .25em 0; }
@@ -15,15 +15,15 @@
 .rich p.dropcap::first-letter {
   /* Illuminated initial in the manner of an insular manuscript: rubric red with a green outline */
   float: left; font: 400 4.4em/.8 var(--display, Georgia, serif); padding: .08em .12em 0 0; color: #87493f;
-  text-shadow: 2px 2px 0 #4f5e4a;
+  text-shadow: 2px 2px 0 #2c4446;
 }
-.rich blockquote { margin: 1.4em 0; padding: .2em 0 .2em 1.1em; border-left: 3px solid #4f5e4a; font-style: italic; color: #4b3d2b; }
+.rich blockquote { margin: 1.4em 0; padding: .2em 0 .2em 1.1em; border-left: 3px solid #2c4446; font-style: italic; color: #4b3d2b; }
 .rich blockquote p:last-child { margin-bottom: 0; }
 
 /* Pull quotes */
 .rich blockquote.pullquote {
   border: 0; padding: .9em 0; margin: 1.3em 0; text-align: center; font: italic 500 1.55em/1.28 var(--serif, Georgia, serif);
-  color: #4f5e4a; border-top: 2px solid #87493f; border-bottom: 2px solid #87493f; position: relative;
+  color: #2c4446; border-top: 2px solid #87493f; border-bottom: 2px solid #87493f; position: relative;
 }
 .rich blockquote.pullquote::before { content: '\201C'; display: block; font: 400 2.2em/0.5 var(--serif, Georgia, serif); color: #87493f; margin: .25em 0 .1em; }
 .rich blockquote.pullquote p { margin: 0 0 .4em; }
@@ -58,7 +58,7 @@
 .rich .layout-col figure.fig { margin: 0 0 1em; }
 
 /* Sidebar box */
-.rich aside.sidebar { margin: 1.6em 0; padding: 1.2em 1.4em; background: rgba(109,118,86,.12); border-top: 3px solid #4f5e4a; font-size: .88em; }
+.rich aside.sidebar { margin: 1.6em 0; padding: 1.2em 1.4em; background: rgba(109,118,86,.12); border-top: 3px solid #2c4446; font-size: .88em; }
 .rich aside.sidebar.side-right { float: right; width: 40%; margin: .3em 0 1em 1.4em; }
 .rich aside.sidebar > :last-child { margin-bottom: 0; }
 

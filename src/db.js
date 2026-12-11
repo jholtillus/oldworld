@@ -53,7 +53,7 @@ CREATE TABLE IF NOT EXISTS subscribers (
   email_hash TEXT NOT NULL UNIQUE,      -- keyed fingerprint, for duplicate checks
   daily INTEGER NOT NULL DEFAULT 0,     -- "any day a new post is made"
   weekly INTEGER NOT NULL DEFAULT 0,    -- "weekly update"
-  book INTEGER NOT NULL DEFAULT 0,      -- "only when the book is ready"
+  book INTEGER NOT NULL DEFAULT 0,      -- "only when the project is ready"
   status TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','confirmed','unsubscribed')),
   created_at TEXT NOT NULL,
   confirmed_at TEXT,

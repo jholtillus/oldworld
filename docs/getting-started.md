@@ -71,7 +71,7 @@ Uploaded images go in `uploads/`. Both folders are ignored by Git.
 | **Feed posts** | Every post. Edit, view or delete them, and remove the demo posts. |
 | **Analytics** | Visitors, sources, top posts, sign-ups and engagement ([details](analytics-and-privacy.md)) |
 | **New post: Video / Note / Article** | The three post composers. Articles use the full rich editor. |
-| **Page gallery** | Images for the "Page Art" gallery. Drag to reorder, and add captions. |
+| **See It gallery** | Images for the "See It" gallery. Drag to reorder, and add captions. |
 | **Menu pages** | The text of each menu page: about pages, roadmap, support and privacy. |
 | **Followers** | Everyone who signed up by email, with their choices. Export to CSV, or block someone from commenting. |
 | **Community** | Moderate comments: reported, waiting for approval, hidden, pinned. Community settings live here too. |

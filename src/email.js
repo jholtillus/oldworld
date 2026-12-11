@@ -72,7 +72,7 @@ const confirmUrl = (id) => `${siteUrl()}/email/confirm?t=${C.token('confirm', id
 const subFromToken = (purpose, t) => { const id = C.checkToken(purpose, t, saltFor); return id ? getSub(id) : null; };
 
 function prefsFrom(input) {
-  // "Only when the book is ready" is exclusive; if it is combined with the others, the others win.
+  // "Only when the project is ready" is exclusive; if it is combined with the others, the others win.
   const daily = !!input.daily; const weekly = !!input.weekly; const book = !!input.book;
   return { daily: daily ? 1 : 0, weekly: weekly ? 1 : 0, book: book && !daily && !weekly ? 1 : 0 };
 }
@@ -204,7 +204,7 @@ ${postal ? `<br>${esc(postal)}` : ''}</td></tr>` : ''}
 }
 const textFooter = () => `\n\n—\nChange what you receive: %%MANAGE_URL%%\nUnsubscribe: %%UNSUB_URL%%${getSetting('email_postal_address', '') ? `\n${getSetting('email_postal_address')}` : ''}`;
 
-const PREF_LABELS = { daily: 'Any day a new post is made', weekly: 'Weekly update', book: 'Only when the book is ready' };
+const PREF_LABELS = { daily: 'Any day a new post is made', weekly: 'Weekly update', book: 'Only when the project is ready' };
 const prefsList = (s) => ['daily', 'weekly', 'book'].filter((k) => s[k]).map((k) => PREF_LABELS[k]).join(', ');
 
 function confirmMessage(sub) {

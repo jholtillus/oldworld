@@ -83,7 +83,7 @@ Main tables (`src/db.js`):
 | `posts` | All posts: type (`dispatch`, `video`, `article`), text, HTML body, images (JSON), status, dates, flags for emailed/pushed, `is_demo` |
 | `pages` | Menu pages: slug, title, HTML |
 | `settings` | Key/value JSON for every back-end setting. Keys starting with `_` are internal; keys starting with `email_` aren't sent to the browser. |
-| `gallery` | Page Art images, captions and order |
+| `gallery` | See It gallery images, captions and order |
 | `subscribers` | Followers: encrypted email, keyed hash, name, choices, status, tokens |
 | `email_jobs` | The send queue |
 | `announcements` | Sent announcements |
