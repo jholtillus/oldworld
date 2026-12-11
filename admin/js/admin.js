@@ -1562,7 +1562,7 @@
     $('#s-fy').addEventListener('input', updateHeaderPrev);
     $('#s-hh').addEventListener('input', (e) => { $('#s-hho').textContent = `${e.target.value}%`; });
     $('#s-hup').addEventListener('click', () => $('#s-hfile').click());
-    $('#s-hreset').addEventListener('click', () => { headerImage = '/img/header-placeholder.svg'; markDirty(); updateHeaderPrev(); });
+    $('#s-hreset').addEventListener('click', () => { headerImage = '/img/header-placeholder.webp'; markDirty(); updateHeaderPrev(); });
     $('#s-hfile').addEventListener('change', async (e) => {
       try { const [u] = await uploadFiles(e.target.files); headerImage = u.src; markDirty(); updateHeaderPrev(); } catch (err) { toast(err.message, true); }
     });

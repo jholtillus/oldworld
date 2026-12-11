@@ -71,7 +71,7 @@ The template ships with generated "Old World" placeholders in `public/img/`. Rep
 | `apple-touch-icon.png` | 180 × 180 | iPhone and iPad home-screen icon |
 | `icon-192.png`, `icon-512.png` | 192, 512 | Android and desktop app icons, notification icon, "Get the app" boxes |
 | `icon-maskable-512.png` | 512 × 512, full-bleed square | Android adaptive icon. Keep the important part inside the central 80% circle. |
-| `header-placeholder.svg` | any wide image | Default header art (or upload yours in Settings → Header) |
+| `header-placeholder.webp` | any wide image, about 2400 px wide | Default header art (or upload yours in Settings → Header) |
 | `demo/panel-*.svg` | | Art for the demo posts. Safe to delete once the demo posts are deleted. |
 
 **Tips**
@@ -126,14 +126,14 @@ Other text lives in:
 
 | File | What's in it |
 |---|---|
-| `public/css/site.css` | Layout and components: header, menu, feed, cards, timeline, columns, gallery, community, worn-edge buttons, phone layouts |
+| `public/css/site.css` | Layout and components: header, menu, feed, cards, timeline, columns, gallery, community, buttons, phone layouts |
 | `public/css/dark.css` | The dark palette (CSS variables) and dark-specific details |
 | `public/css/rich.css` | Article and page typography: drop caps, pull quotes, figures, columns |
 | `admin/css/admin.css` | The back end |
 
 **Colors are CSS variables.** For example `--bg`, `--text`, `--poppy` (the main accent), `--button`, `--progress`, `--video`, `--dispatch` and `--article`. They're set in `dark.css`. The back end's **Colors** page overrides them without editing files. The list of colors it shows is `THEME_VARS` in `src/content.js`; add a variable there to make it adjustable.
 
-**The worn-edge buttons** come from an SVG filter (`#rough`) in `public/index.html`, applied to a `::before` layer behind each button (search `site.css` for "Rough-edged buttons"). To get plain rectangular buttons, remove the `filter: url(#rough)` line.
+**Buttons** are plain rectangles. The colour sits in a `::before` layer behind each button and each kind of button sets its colour through `--rb` (search `site.css` for "Buttons: plain rectangles"). For rounded corners, change `border-radius: 0 !important` in that rule.
 
 **Phone layouts** are at `max-width: 860px` (timeline moves into the menu, tables stack) and `max-width: 1023px` (the menu becomes a ☰ button).
 

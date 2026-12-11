@@ -35,7 +35,7 @@ Old World gives a creator a home on the web that they own. It combines a social-
 - **Support page** with your shop button, a product carousel read automatically from your shop (Shopify, WooCommerce, Squarespace and most others), and an optional link to Ko-fi, Patreon or similar.
 - **Community**: a second feed where followers post questions and comments, with replies, likes, pinning and moderation. It has its own timeline.
 - **Comments, likes and sharing** on every post. Sharing includes a generated share image.
-- **Dark design** with hand-made, worn-edge buttons and the Sorts Mill Goudy typeface. Every color can be changed from the back end.
+- **Dark design** with plain rectangular buttons, a sea-and-storm palette and the Sorts Mill Goudy typeface. Every color can be changed from the back end.
 - **Installable app (PWA)**: visitors can add the site to their home screen. It opens full screen and works offline for recently read pages.
 - **App notifications**: visitors choose what each device is notified about (new notes, videos, articles, replies, announcements).
 - **Request a feature**: a footer link that drops suggestions into a review list in the back end.

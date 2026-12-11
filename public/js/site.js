@@ -93,7 +93,7 @@
   function applySettings() {
     const hero = $('#hero');
     const art = $('#hero-art');
-    art.src = S.header_image || '/img/header-placeholder.svg';
+    art.src = S.header_image || '/img/header-placeholder.webp';
     responsive(art, '100vw');
     art.alt = S.site_title ? `${S.site_title} header artwork` : '';
     art.style.objectPosition = S.header_focus || '50% 50%';
@@ -1914,7 +1914,7 @@
       const ctx = cv.getContext('2d');
       const css = getComputedStyle(document.documentElement);
       const v = (n, d) => css.getPropertyValue(n).trim() || d;
-      const bg = v('--bg', '#1b181a'), card = v('--surface', '#262226'), text = v('--text', '#ece3d4'), muted = v('--muted', '#a9a193');
+      const bg = v('--bg', '#141c1e'), card = v('--surface', '#1c2629'), text = v('--text', '#e9e6dc'), muted = v('--muted', '#9ba8a8');
       ctx.fillStyle = bg; ctx.fillRect(0, 0, W, cv.height);
       let y = 56;
       const logo = await loadImg(S.logo_image ? (S.logo_image === '/img/logo.webp' ? '/img/logo-800.webp' : S.logo_image) : '');
@@ -1959,7 +1959,7 @@
       }
       cy += 30;
       ctx.fillStyle = card; ctx.beginPath(); ctx.roundRect(pad, cardTop, W - pad * 2, cy - cardTop, 28); ctx.fill();
-      ctx.strokeStyle = v('--line', '#3e373b'); ctx.lineWidth = 2; ctx.stroke();
+      ctx.strokeStyle = v('--line', '#354549'); ctx.lineWidth = 2; ctx.stroke();
       ops.forEach((f) => f());
       y = cy + 50;
       ctx.fillStyle = muted; ctx.font = '400 30px "Sorts Mill Goudy"'; ctx.textAlign = 'center';

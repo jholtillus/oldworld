@@ -1,30 +1,30 @@
 [hidden] { display: none !important; }
 :root {
-  /* Palette sampled from the Old World page art: muted sage, olive, paper, dusty rose, misty blue-grey, plum-black ink */
-  --bg: #e9e5d9;
-  --surface: #f5f2ea;
-  --surface-2: #edeade;
-  --line: #d3cfbf;
-  --text: #2f2c28;
-  --muted: #6e6b5f;
-  --forest: #3e4537;
-  --forest-2: #555e48;
-  --moss: #6d7656;
-  --leaf: #9a9f80;
-  --sun: #cdc3a0;
-  --marigold: #a8895e;
-  --poppy: #9a6258;
-  --poppy-2: #ad776c;
-  --petal: #8794a0;
-  --mist: #6e7d8b;
-  --mist-2: #a3b0bc;
-  --vellum: #ebe4d3;
-  --ink: #2e2729;
-  --rubric: #87493f;
-  --verdigris: #4f5e4a;
-  --video: #9a6258;
-  --dispatch: #627485;
-  --article: #6d7656;
+  /* Light fallback palette from the header painting: storm sky, sea green, sail canvas, hull umber, sunlit gold */
+  --bg: #e6e8e3;
+  --surface: #f4f3ee;
+  --surface-2: #e9ebe6;
+  --line: #c9d0cd;
+  --text: #1f2a2c;
+  --muted: #5e6c6d;
+  --forest: #1c2a2b;
+  --forest-2: #3f5f60;
+  --moss: #4f7469;
+  --leaf: #78908a;
+  --sun: #dcc791;
+  --marigold: #a8844e;
+  --poppy: #8f4f3a;
+  --poppy-2: #a8634b;
+  --petal: #6f8ea4;
+  --mist: #5e7f99;
+  --mist-2: #a6bfd0;
+  --vellum: #eeece4;
+  --ink: #1f2729;
+  --rubric: #8f4f3a;
+  --verdigris: #3f5f60;
+  --video: #8f4f3a;
+  --dispatch: #4f7390;
+  --article: #4f7469;
   --radius: 12px;
   --display: 'Sorts Mill Goudy', 'Goudy Old Style', Garamond, Georgia, serif;
   --serif: 'Sorts Mill Goudy', 'Goudy Old Style', Garamond, Georgia, serif;
@@ -35,8 +35,8 @@ html { scroll-padding-top: calc(var(--nav-h) + 16px); }
 body {
   margin: 0; color: var(--text); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased;
   background:
-    radial-gradient(1200px 600px at 85% 10%, rgba(205,195,160,.18), transparent 60%),
-    radial-gradient(900px 700px at 0% 60%, rgba(132,136,108,.14), transparent 60%),
+    radial-gradient(1200px 600px at 85% 10%, rgba(220,199,145,.18), transparent 60%),
+    radial-gradient(900px 700px at 0% 60%, rgba(95,140,135,.14), transparent 60%),
     var(--bg);
   background-attachment: fixed;
 }
@@ -99,12 +99,12 @@ button { font: inherit; color: inherit; }
 .nav-btn.primary {
   background: linear-gradient(180deg, var(--poppy-2), var(--poppy));
   border-color: #b98a80;}
-.nav-btn.primary:hover, .nav-btn.primary[aria-expanded="true"] { background: linear-gradient(180deg, #b58176, var(--poppy-2)); border-color: #c49c93; }
+.nav-btn.primary:hover, .nav-btn.primary[aria-expanded="true"] { background: linear-gradient(180deg, #a8634b, var(--poppy-2)); border-color: #c49c93; }
 .nav-btn .caret { border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s; }
 .nav-btn[aria-expanded="true"] .caret, .nav-btn.gallery-open .caret { transform: rotate(-135deg) translateY(-1px); }
 .nav-btn.gallery-open { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.25); }
-.nav-btn.support { border-color: rgba(205,195,160,.55); }
-.nav-btn.support:hover { background: rgba(205,195,160,.14); }
+.nav-btn.support { border-color: rgba(220,199,145,.55); }
+.nav-btn.support:hover { background: rgba(220,199,145,.14); }
 .nav-btn.disabled { opacity: .45; cursor: not-allowed; background: none !important; border-color: transparent !important; }
 .nav-tip {
   position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%) translateY(-4px);
@@ -335,7 +335,7 @@ button { font: inherit; color: inherit; }
 .tl-month.dense { background: var(--leaf); }
 .tl-mlabel { position: absolute; right: 22px; transform: translateY(-50%); font-size: 13px; color: var(--muted); pointer-events: none; white-space: nowrap; }
 .tl-thumb { position: absolute; right: 0; left: 0; height: 0; pointer-events: none; transition: top .12s linear; }
-.tl-thumb::after { content: ''; position: absolute; right: 4px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: var(--poppy); box-shadow: 0 0 0 4px rgba(154,98,88,.2); }
+.tl-thumb::after { content: ''; position: absolute; right: 4px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: var(--poppy); box-shadow: 0 0 0 4px rgba(143,79,58,.2); }
 .tl-thumb span { position: absolute; right: 26px; top: -12px; background: var(--poppy); color: #fff; font: 400 13px var(--sans); padding: 3px 8px; border-radius: 4px; white-space: nowrap; opacity: 0; transition: opacity .2s; }
 .timeline.scrolling .tl-thumb span { opacity: 1; }
 .timeline:hover .tl-thumb span { opacity: 0; }
@@ -430,8 +430,8 @@ body.locked { overflow: hidden; }
 @media (max-width: 860px) { body.gallery-is-open .timeline-col { display: none; } }
 
 /* ---------- Follow along (email sign-up) ---------- */
-.nav-btn.follow-btn { gap: 8px; background: rgba(110,125,139,.45); border-color: rgba(163,176,188,.6); }
-.nav-btn.follow-btn:hover { background: rgba(110,125,139,.7); }
+.nav-btn.follow-btn { gap: 8px; background: rgba(94,127,153,.45); border-color: rgba(166,191,208,.6); }
+.nav-btn.follow-btn:hover { background: rgba(94,127,153,.7); }
 .nav-btn.follow-btn svg { fill: currentColor; }
 .follow {
   position: fixed; z-index: 70; right: 22px; bottom: 22px; width: min(400px, calc(100vw - 24px)); max-height: calc(100vh - var(--nav-h) - 40px); overflow: auto;
@@ -516,7 +516,7 @@ body.view-community #feed-status, body.view-community #feed-sentinel { display: 
 .cbox-who { flex: 1; font-size: 14px; color: var(--muted); }
 .cbox-who a { color: var(--muted); }
 .cbox-count { font-size: 13px; color: var(--marigold); }
-.cbox-btn { border: 0; border-radius: 999px; background: var(--forest-2); color: #fbf4e8; cursor: pointer; }
+.cbox-btn { border: 0; border-radius: 999px; background: var(--forest-2); color: #f5f1e6; cursor: pointer; }
 .cbox-btn:disabled { opacity: .45; cursor: default; }
 .cbox-name { display: flex; gap: 8px; align-items: end; flex-wrap: wrap; padding: 8px 0; }
 .cbox-name label { flex: 1; min-width: 200px; font-size: 14px; color: var(--muted); }
@@ -529,7 +529,7 @@ body.view-community #feed-status, body.view-community #feed-sentinel { display: 
 .comments-title { margin: 0 0 14px; color: var(--ink, var(--text)); }
 .comments .cm-list { margin-top: 18px; display: flex; flex-direction: column; gap: 18px; }
 .cm { display: grid; grid-template-columns: 40px 1fr; gap: 12px; font-family: var(--sans); color: var(--ink, var(--text)); }
-.cm-av { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; display: grid; place-items: center; color: #fbf4e8; font: 400 18px var(--sans); }
+.cm-av { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; display: grid; place-items: center; color: #f5f1e6; font: 400 18px var(--sans); }
 .cm-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-size: 15px; }
 .cm-head time { color: var(--muted); font-size: 13.5px; }
 .cm-badge { color: var(--verdigris); border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; }
@@ -554,7 +554,7 @@ a.cm-ctx:hover { color: var(--verdigris); }
 .edit-log ol { margin: 8px 0 0; padding-left: 20px; }.edit-note { display: block; font-style: italic; }
 
 /* ---------- Share window ---------- */
-.share-modal { position: fixed; inset: 0; z-index: 90; background: rgba(8,7,8,.7); display: grid; place-items: center; padding: 16px; }
+.share-modal { position: fixed; inset: 0; z-index: 90; background: rgba(5,9,10,.7); display: grid; place-items: center; padding: 16px; }
 .share-box { position: relative; width: min(520px, 100%); max-height: calc(100vh - 32px); overflow: auto; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 16px; padding: 22px; box-shadow: 0 30px 70px rgba(0,0,0,.6); }
 .share-box h2 { font: 400 26px var(--display); margin: 0 40px 14px 0; }
 .share-box h3 { margin: 18px 0 8px; color: var(--verdigris); }
@@ -586,7 +586,7 @@ b, strong { font-weight: 400; }
 .hero-text p { font-size: clamp(18px, 2.2vw, 24px); }
 .mainnav { --nav-h: 54px; }.nav-list { gap: 2px; }
 .nav-btn { height: 32px; padding: 0 10px; font: 400 15.5px var(--sc); letter-spacing: .01em; }
-.nav-btn.primary { height: 34px; padding: 0 14px; font: 400 15.5px var(--display); margin-right: 6px; box-shadow: 0 0 0 2px rgba(154,98,88,.2), 0 4px 12px rgba(154,98,88,.25); }
+.nav-btn.primary { height: 34px; padding: 0 14px; font: 400 15.5px var(--display); margin-right: 6px; box-shadow: 0 0 0 2px rgba(143,79,58,.2), 0 4px 12px rgba(143,79,58,.25); }
 .nav-btn .caret { width: 6px; height: 6px; border-width: 0 1.5px 1.5px 0; }
 .nav-btn.follow-btn svg { width: 15px; height: 15px; }
 .nav-brand { font: 400 21px var(--display); letter-spacing: .03em; }
@@ -662,7 +662,7 @@ html.is-app .app-link { display: none; }
 .app-banner span { flex: 1; display: flex; flex-direction: column; line-height: 1.25; font-size: 16px; }
 .app-banner small { color: var(--muted); font-size: 14px; }
 .app-banner b { font-weight: 400; }
-.app-go { border: 0; border-radius: 999px; background: var(--forest-2); color: #fbf4e8; padding: 7px 16px; font: 400 15.5px var(--sans); cursor: pointer; }
+.app-go { border: 0; border-radius: 999px; background: var(--forest-2); color: #f5f1e6; padding: 7px 16px; font: 400 15.5px var(--sans); cursor: pointer; }
 .app-x { border: 0; background: none; color: var(--muted); font-size: 24px; line-height: 1; width: 32px; height: 32px; cursor: pointer; }
 .app-box { text-align: center; }
 .app-box h2 { margin-right: 0; }
@@ -688,11 +688,10 @@ html.is-app .app-link { display: none; }
 
 
 /* ======================================================================
-   Rough-edged buttons: solid blocks with worn edges, like brick or old paper.
-   The colour block sits in ::before and is roughened by the #rough SVG filter,
-   so the lettering on top stays crisp. Colours come from the Colors page.
+   Buttons: plain rectangles. The colour block sits in ::before so each kind
+   of button sets only --rb. Colours come from the Colors page.
    ====================================================================== */
-:root { --nav-bg: #181616; --button: #5f6a52; --button-text: #fbf4e8; --track: #2a3037; --progress: #8495a5; --progress-2: #b1bbc7; --countdown-bg: #1f252b; }
+:root { --nav-bg: #10171a; --button: #3f5f60; --button-text: #f5f1e6; --track: #213039; --progress: #5e7f99; --progress-2: #a6bfd0; --countdown-bg: #172229; }
 .mainnav { box-shadow: none; }
 .nav-btn, .feedswitch button, .chip, .badge, .read-more, .cbox-btn, .cmp-post, .cmp-x button, .follow-submit,
 .shop-btn, .cd-link, .cd-unit, .act-more, .app-go, .share-box button:not(.share-close), .share-apps a, .alt-support a,
@@ -705,7 +704,7 @@ html.is-app .app-link { display: none; }
 .cd-unit::before, .act-more::before, .app-go::before, .share-box button:not(.share-close)::before, .share-apps a::before,
 .alt-support a::before, .gal-btn::before, .car-btn::before {
   content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: var(--rb, var(--button)); filter: url(#rough); transition: background .15s;
+  background: var(--rb, var(--button)); transition: background .15s;
 }
 /* Colour of each kind of button */
 .nav-btn { --rb: transparent; color: var(--text); }
@@ -732,8 +731,8 @@ html.is-app .app-link { display: none; }
 .feedswitch button:not(.on):hover { color: var(--text); --rb: color-mix(in srgb, var(--surface-2) 80%, #fff 6%); }
 /* Filter bar: no pill outline around the chips */
 .filters { border-radius: 0; }
-/* Progress bar: rough track and fill */
-.progress-track { background: var(--track) !important; border: 0 !important; border-radius: 0 !important; overflow: visible !important; box-shadow: none !important; filter: url(#rough-thin); height: 14px; }
+/* Progress bar: flat track and fill */
+.progress-track { background: var(--track) !important; border: 0 !important; border-radius: 0 !important; overflow: visible !important; box-shadow: none !important; height: 14px; }
 .progress-fill { border-radius: 0 !important; background: linear-gradient(90deg, var(--progress), var(--progress-2)) !important; box-shadow: none !important; }
 .progress-value { color: var(--progress-2); }
 /* Disabled buttons fade but keep their shape */
@@ -742,13 +741,13 @@ html.is-app .app-link { display: none; }
 /* Header: logo sits lower and closer to the tagline */
 .hero.has-logo .hero-text { bottom: 4.5%; }
 .hero.has-logo .hero-text p { margin-top: 0; }
-/* Image arrows: keep them over the images (the rough-button rule above makes buttons position: relative) */
+/* Image arrows: keep them over the images (the button rule above makes buttons position: relative) */
 .gal-btn, .car-btn { position: absolute !important; z-index: 2; }
-.car-btn { --rb: rgba(27,24,26,.82); color: var(--text) !important; width: 40px; height: 40px; font-size: 28px; opacity: .85; }
+.car-btn { --rb: rgba(20,28,30,.82); color: var(--text) !important; width: 40px; height: 40px; font-size: 28px; opacity: .85; }
 .car-btn:hover { --rb: rgba(47,42,46,.95); opacity: 1; }
 .carousel .car-btn:not([disabled]) { opacity: .85; }
 .carousel:hover .car-btn:not([disabled]) { opacity: 1; }
-.gal-btn { --rb: rgba(27,24,26,.85); }
+.gal-btn { --rb: rgba(20,28,30,.85); }
 @media (hover: none) { .car-btn { display: none; } }
 
 /* Support page: product carousel from the shop */
@@ -762,7 +761,7 @@ html.is-app .app-link { display: none; }
 .sp-title { font-size: 15px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .sp-item:hover .sp-title { text-decoration: underline; }
 .sp-price { font-size: 14px; color: var(--muted); }
-.sp-sold { position: absolute; left: 6px; top: 6px; background: rgba(27,24,26,.85); color: var(--text); font-size: 12px; padding: 1px 7px; }
+.sp-sold { position: absolute; left: 6px; top: 6px; background: rgba(20,28,30,.85); color: var(--text); font-size: 12px; padding: 1px 7px; }
 .shop-products .car-btn { top: 84px; }
 .shop-products .sp-prev { left: 2px; } .shop-products .sp-next { right: 2px; }
 .shop-products .car-btn[disabled] { opacity: 0 !important; }
@@ -852,7 +851,7 @@ body.tld-open .tld { transform: none; }
 /* One menu-bar height everywhere, so anything that sticks under the bar sits right against it */
 :root { --nav-h: 54px; }
 .filters { top: calc(var(--nav-h) - 1px); }
-/* "Show more posts" under the feed: quiet, in the worn-edge style */
+/* "Show more posts" under the feed: quiet, in the button style */
 .feed-status .feed-more { --rb: var(--surface-2); color: var(--text) !important; font: 400 17px var(--sans); font-style: normal; padding: 10px 26px; border: 0; cursor: pointer; }
 .feed-status .feed-more:hover { --rb: color-mix(in srgb, var(--surface-2) 80%, #fff 8%); }
 
