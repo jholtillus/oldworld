@@ -1,0 +1,7 @@
+node_modules/
+data/
+uploads/
+.env
+admin/js/editor.bundle.js
+admin/js/editor.bundle.css
+.dev-email-key

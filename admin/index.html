@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Old World Admin</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/img/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/vendor/fonts/sorts-mill-goudy/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/sorts-mill-goudy/400-italic.css">
+  <link rel="stylesheet" href="/css/rich.css">
+  <link rel="stylesheet" href="/css/dark.css">
+  <link rel="stylesheet" href="/admin/css/admin.css">
+</head>
+<body>
+  <div id="login" class="login" hidden>
+    <form class="login-card" id="login-form">
+      <h1 id="login-brand">Old World</h1>
+      <p>Sign in to manage the site.</p>
+      <label for="lu">Username</label><input id="lu" name="username" autocomplete="username" required>
+      <label for="lp">Password</label><input id="lp" name="password" type="password" autocomplete="current-password" required>
+      <div id="lcode-wrap" hidden><label for="lcode">Code from your authenticator app</label>
+        <input id="lcode" name="code" inputmode="numeric" autocomplete="one-time-code" placeholder="123 456" maxlength="14">
+        <p class="hint login-hint">No phone? Enter one of your recovery codes instead.</p></div>
+      <button class="btn primary" type="submit">Sign in</button>
+      <div class="form-error" id="login-error" role="alert"></div>
+    </form>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <header class="m-top">
+      <button type="button" class="m-menu" id="m-menu" aria-label="Open the menu" aria-expanded="false" aria-controls="side"><span></span><span></span><span></span></button>
+      <span class="m-brand" id="m-brand">Old World</span>
+      <span class="m-page" id="m-page"></span>
+    </header>
+    <div class="side-backdrop" id="side-backdrop" hidden></div>
+    <aside class="side" id="side">
+      <div class="side-brand"><span class="side-brand-name" id="side-brand">Old World</span> <span>Admin</span></div>
+      <nav class="side-nav">
+        <a href="#/posts" data-nav="posts">Feed posts</a>
+        <a href="#/analytics" data-nav="analytics">Analytics</a>
+        <div class="side-label">New post</div>
+        <a href="#/new/video" data-nav="new/video"><i class="dot video"></i>Video</a>
+        <a href="#/new/dispatch" data-nav="new/dispatch"><i class="dot dispatch"></i>Note</a>
+        <a href="#/new/article" data-nav="new/article"><i class="dot article"></i>Article</a>
+        <div class="side-label">Site</div>
+        <a href="#/gallery" data-nav="gallery">Page gallery</a>
+        <a href="#/pages" data-nav="pages">Menu pages</a>
+        <div class="side-label">Followers</div>
+        <a href="#/followers" data-nav="followers">Followers</a>
+        <a href="#/community" data-nav="community">Community <span class="nav-count" id="nav-comm"></span></a>
+        <a href="#/requests" data-nav="requests">Feature requests <span class="nav-count" id="nav-req"></span></a>
+        <a href="#/email" data-nav="email">Email &amp; announcements</a>
+        <a href="#/email-template" data-nav="email-template">Email template</a>
+        <a href="#/notifications" data-nav="notifications">Notifications</a>
+        <div class="side-label">Setup</div>
+        <a href="#/settings" data-nav="settings">Settings</a>
+        <a href="#/colors" data-nav="colors">Colors</a>
+        <a href="#/storage" data-nav="storage">Storage</a>
+        <a href="#/security" data-nav="security">Security log</a>
+      </nav>
+      <div class="side-foot">
+        <a href="/" target="_blank" rel="noopener">View site &#8599;</a>
+        <button id="logout" class="linklike">Sign out</button>
+      </div>
+    </aside>
+    <main class="main" id="view"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="/admin/js/editor.bundle.js"></script>
+  <script src="/admin/js/admin.js"></script>
+</body>
+</html>

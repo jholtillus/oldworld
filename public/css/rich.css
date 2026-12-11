@@ -1,0 +1,81 @@
+/* Long-form typography. Shared by the public reader panels and the admin editor. */
+.rich { font: 400 20px/1.62 var(--serif, Georgia, serif); color: var(--ink, #2a2219); overflow-wrap: break-word; }
+.rich::after { content: ''; display: table; clear: both; }
+.rich > * { margin-top: 0; }
+.rich p { margin: 0 0 1em; }
+.rich h2 { font: 400 32px/1.2 var(--display, Georgia, serif); margin: 1.5em 0 .5em; color: #2a2219; }
+.rich h3 { font: italic 400 25px/1.25 var(--serif, Georgia, serif); margin: 1.4em 0 .45em; color: #4f5e4a; }
+.rich h4 { font: 400 19px/1.4 var(--sc, Georgia, serif); letter-spacing: .05em; color: #87493f; margin: 1.6em 0 .5em; }
+.rich a { color: #4f5e4a; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rich mark { background: #e6dcb4; color: inherit; padding: 0 .12em; }
+.rich ul, .rich ol { margin: 0 0 1em; padding-left: 1.3em; }
+.rich li { margin: .25em 0; }
+.rich li p { margin: 0; }
+.rich .lede, .rich p.lede { font-size: 1.2em; line-height: 1.5; color: #3a2f22; }
+.rich p.dropcap::first-letter {
+  /* Illuminated initial in the manner of an insular manuscript: rubric red with a green outline */
+  float: left; font: 400 4.4em/.8 var(--display, Georgia, serif); padding: .08em .12em 0 0; color: #87493f;
+  text-shadow: 2px 2px 0 #4f5e4a;
+}
+.rich blockquote { margin: 1.4em 0; padding: .2em 0 .2em 1.1em; border-left: 3px solid #4f5e4a; font-style: italic; color: #4b3d2b; }
+.rich blockquote p:last-child { margin-bottom: 0; }
+
+/* Pull quotes */
+.rich blockquote.pullquote {
+  border: 0; padding: .9em 0; margin: 1.3em 0; text-align: center; font: italic 500 1.55em/1.28 var(--serif, Georgia, serif);
+  color: #4f5e4a; border-top: 2px solid #87493f; border-bottom: 2px solid #87493f; position: relative;
+}
+.rich blockquote.pullquote::before { content: '\201C'; display: block; font: 400 2.2em/0.5 var(--serif, Georgia, serif); color: #87493f; margin: .25em 0 .1em; }
+.rich blockquote.pullquote p { margin: 0 0 .4em; }
+.rich blockquote.pullquote p:not(:first-child):last-child { font: 400 .55em/1.4 var(--sc, Georgia, serif); font-style: normal; letter-spacing: .06em; color: #87493f; margin-top: .8em; }
+.rich blockquote.pullquote.pq-left { float: left; width: 42%; margin: .3em 1.4em 1em 0; text-align: left; }
+.rich blockquote.pullquote.pq-right { float: right; width: 42%; margin: .3em 0 1em 1.4em; text-align: left; }
+.rich blockquote.pullquote.pq-left::before, .rich blockquote.pullquote.pq-right::before { text-align: left; }
+.rich blockquote.pullquote.pq-wide { font-size: 2em; padding: 1em 6%; }
+
+/* Figures */
+.rich figure.fig { margin: 1.6em 0; }
+.rich figure.fig img { width: 100%; height: auto; border-radius: 2px; }
+.rich figure.fig figcaption { font: italic 400 16px/1.45 var(--serif, Georgia, serif); color: #6e5f48; margin-top: .6em; padding-left: .8em; border-left: 2px solid #87493f; }
+.rich figure.fig-wide { margin-left: -56px; margin-right: -56px; }
+.rich figure.fig-wide figcaption { margin-left: 56px; margin-right: 56px; }
+.rich figure.fig-left { float: left; width: 46%; margin: .3em 1.4em 1em 0; }
+.rich figure.fig-right { float: right; width: 46%; margin: .3em 0 1em 1.4em; }
+.rich figure.fig-small { width: 60%; margin-left: auto; margin-right: auto; }
+
+/* Flowing magazine columns */
+.rich .flow-cols { column-gap: 2.2em; column-rule: 1px solid rgba(79,94,74,.3); margin: 1.4em 0; font-size: .9em; text-align: justify; hyphens: auto; }
+.rich .flow-cols[data-count="2"] { column-count: 2; }
+.rich .flow-cols[data-count="3"] { column-count: 3; }
+.rich .flow-cols > * { break-inside: avoid-column; }
+.rich .flow-cols h2, .rich .flow-cols h3 { column-span: all; }
+
+/* Side-by-side layout columns */
+.rich .layout-cols { display: grid; gap: 2em; margin: 1.6em 0; }
+.rich .layout-cols[data-count="2"] { grid-template-columns: 1fr 1fr; }
+.rich .layout-cols[data-count="3"] { grid-template-columns: 1fr 1fr 1fr; }
+.rich .layout-col > :last-child { margin-bottom: 0; }
+.rich .layout-col figure.fig { margin: 0 0 1em; }
+
+/* Sidebar box */
+.rich aside.sidebar { margin: 1.6em 0; padding: 1.2em 1.4em; background: rgba(109,118,86,.12); border-top: 3px solid #4f5e4a; font-size: .88em; }
+.rich aside.sidebar.side-right { float: right; width: 40%; margin: .3em 0 1em 1.4em; }
+.rich aside.sidebar > :last-child { margin-bottom: 0; }
+
+/* Ornamental divider */
+.rich hr { border: 0; height: 24px; margin: 2em 0; text-align: center; overflow: visible; clear: both; }
+.rich hr::after { content: '\2766\00a0\00a0\2766\00a0\00a0\2766'; color: #87493f; font-size: 18px; letter-spacing: .3em; }
+
+/* Embedded video */
+.rich div[data-youtube-video] { margin: 1.6em 0; }
+.rich div[data-youtube-video] iframe { width: 100%; height: auto; aspect-ratio: 16/9; border: 0; display: block; }
+
+@media (max-width: 700px) {
+  .rich { font-size: 19px; }
+  .rich figure.fig-wide { margin-left: -22px; margin-right: -22px; }
+  .rich figure.fig-wide figcaption { margin-left: 22px; margin-right: 22px; }
+  .rich figure.fig-left, .rich figure.fig-right, .rich blockquote.pullquote.pq-left, .rich blockquote.pullquote.pq-right, .rich aside.sidebar.side-right { float: none; width: auto; margin: 1.2em 0; }
+  .rich figure.fig-small { width: 100%; }
+  .rich .flow-cols[data-count] { column-count: 1; }
+  .rich .layout-cols[data-count] { grid-template-columns: 1fr; }
+}

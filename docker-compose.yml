@@ -1,0 +1,39 @@
+# Old World on any server with Docker: the site plus Caddy, a web server that gets and renews the
+# HTTPS certificate automatically. See docs/deploying.md.
+#
+#   1. cp .env.example .env      and fill it in (at least ADMIN_PASSWORD, PUBLIC_URL, EMAIL_KEY)
+#   2. edit Caddyfile             put your domain on the first line
+#   3. docker compose up -d --build
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      DATA_DIR: /data
+      UPLOAD_DIR: /uploads
+      TRUST_PROXY_HOPS: "${TRUST_PROXY_HOPS:-1}"   # 1 = Caddy only; 2 if a CDN (e.g. CloudFront) is in front of Caddy
+    volumes:
+      - app_data:/data          # database (posts, followers, settings)
+      - app_uploads:/uploads    # uploaded images
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+
+volumes:
+  app_data:
+  app_uploads:
+  caddy_data:
+  caddy_config:

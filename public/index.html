@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--META-->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/img/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Old World">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="stylesheet" href="/vendor/fonts/sorts-mill-goudy/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/sorts-mill-goudy/400-italic.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/rich.css">
+  <link rel="stylesheet" href="/css/dark.css">
+  <meta name="theme-color" content="#1b181a">
+  <!--BOOT-->
+</head>
+<body>
+  <!-- Worn-edge effect used by every button and the progress bar -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="rough" x="-4%" y="-25%" width="108%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035 0.22" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="rough-thin" x="-2%" y="-40%" width="104%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03 0.35" numOctaves="3" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+  <a class="skip" href="#feed">Skip to the feed</a>
+
+  <header class="hero" id="hero">
+    <img class="hero-art" id="hero-art" alt="">
+    <div class="hero-shade"></div>
+    <div class="hero-text" id="hero-text">
+      <h1 id="site-title"><img class="hero-logo" id="hero-logo" alt="" hidden><span id="site-title-text"></span></h1>
+      <p id="site-tagline"></p>
+    </div>
+  </header>
+
+  <nav class="mainnav" id="mainnav" aria-label="Project">
+    <div class="mainnav-inner">
+      <a class="nav-brand" href="/" id="nav-brand"></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+        <span></span><span></span><span></span><span class="sr">Menu</span>
+      </button>
+      <ul class="nav-list" id="nav-list"></ul>
+    </div>
+  </nav>
+
+  <section class="countdown" id="countdown" aria-live="off" hidden>
+    <div class="cd-inner">
+      <span class="cd-label" id="cd-label"></span>
+      <div class="cd-clock" id="cd-clock" role="timer">
+        <span class="cd-unit"><b id="cd-d">0</b><small>days</small></span>
+        <span class="cd-unit"><b id="cd-h">00</b><small>hours</small></span>
+        <span class="cd-unit"><b id="cd-m">00</b><small>minutes</small></span>
+        <span class="cd-unit"><b id="cd-s">00</b><small>seconds</small></span>
+      </div>
+      <span class="cd-done" id="cd-done" hidden></span>
+      <a class="cd-link" id="cd-link" target="_blank" rel="noopener" hidden></a>
+    </div>
+  </section>
+
+  <section class="progress-wrap" id="progress" aria-label="Project progress">
+    <div class="progress-head">
+      <span class="progress-label" id="progress-label"></span>
+      <span class="progress-value" id="progress-value"></span>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </section>
+
+  <section class="gallery-wrap" id="gallery" aria-label="Page art" aria-hidden="true">
+    <div class="gal-head">
+      <h2 id="gal-title"></h2><span class="gal-count" id="gal-count"></span>
+      <button class="gal-close" id="gal-close" aria-label="Close the page gallery">&times;</button>
+    </div>
+    <div class="gal-body">
+      <button class="gal-btn gal-prev" id="gal-prev" aria-label="Previous page">&#8249;</button>
+      <div class="gal-track" id="gal-track" tabindex="0"></div>
+      <button class="gal-btn gal-next" id="gal-next" aria-label="Next page">&#8250;</button>
+    </div>
+  </section>
+
+  <div class="stage" id="stage">
+    <main class="feed-col" id="feed">
+      <div id="composer-slot"></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter the feed by post type"></div>
+      <div class="feed" id="feed-list" aria-live="polite"></div>
+      <div class="feed-status" id="feed-status"></div>
+      <div id="feed-sentinel"></div>
+    </main>
+    <aside class="timeline-col" aria-label="Timeline">
+      <div class="timeline" id="timeline">
+        <div class="tl-rail" id="tl-rail"></div>
+        <div class="tl-thumb" id="tl-thumb"><span id="tl-thumb-label"></span></div>
+        <div class="tl-hover" id="tl-hover"></div>
+      </div>
+    </aside>
+
+    <!-- Overlay column for menu pages and full articles -->
+    <div class="panel-backdrop" id="panel-backdrop" hidden></div>
+    <section class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
+      <button class="panel-close" id="panel-close" aria-label="Close">&times;</button>
+      <div class="panel-body" id="panel-body"></div>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Images" hidden>
+    <div class="lb-track" id="lb-track"></div>
+    <p class="lb-count" id="lb-count" aria-live="polite"></p>
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-prev" aria-label="Previous image">&#8249;</button>
+    <button class="lb-next" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <footer class="site-footer"><p id="footer-text"></p></footer>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>

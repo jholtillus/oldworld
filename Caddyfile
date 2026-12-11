@@ -1,0 +1,9 @@
+# Replace example.com with your domain (and add www.example.com if you use it, separated by a comma).
+# Point the domain's DNS at this server first; Caddy then gets the HTTPS certificate by itself.
+example.com {
+	encode zstd gzip
+	request_body {
+		max_size 320MB
+	}
+	reverse_proxy app:3000
+}

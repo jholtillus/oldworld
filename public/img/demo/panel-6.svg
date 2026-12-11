@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24303f"/><stop offset="1" stop-color="#0d0d12"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#g)"/>
+<g fill="none" stroke="#8fb3d9" stroke-opacity=".35" stroke-width="3">
+<rect x="40" y="40" width="1120" height="720"/><rect x="60" y="60" width="520" height="330"/><rect x="600" y="60" width="540" height="330"/><rect x="60" y="410" width="1080" height="330"/>
+</g>
+<circle cx="840" cy="240" r="108" fill="#8fb3d9" fill-opacity=".18"/>
+<path d="M60 740 L440 500 L600 680 L820 568 L1140 740Z" fill="#8fb3d9" fill-opacity=".14"/>
+<text x="600" y="590" text-anchor="middle" font-family="Georgia, serif" font-size="120" fill="#8fb3d9" fill-opacity=".75">VI</text>
+<text x="600" y="660" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="8" fill="#8fb3d9" fill-opacity=".6">PLACEHOLDER PANEL</text>
+</svg>
