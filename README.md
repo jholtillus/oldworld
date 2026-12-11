@@ -59,7 +59,7 @@ Old World gives a creator a home on the web that they own. It combines a social-
 |---|---|
 | ![Feed](docs/images/feed.webp) | ![Article in the reading column](docs/images/article.webp) |
 | The feed with filters and timeline | An article in the pop-out reading column |
-| ![See It gallery](docs/images/page-art.webp) | ![Support page](docs/images/support.webp) |
+| ![See It gallery](docs/images/see-it.webp) | ![Support page](docs/images/support.webp) |
 | The See It gallery | The Support page with shop and product carousel |
 | ![Back end: posts](docs/images/admin-posts.webp) | ![Back end: colors](docs/images/admin-colors.webp) |
 | The back end's post list | Change every color, with a live preview |

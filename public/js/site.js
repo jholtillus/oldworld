@@ -1043,7 +1043,7 @@
       next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
     }
     function render() {
-      $('#gal-count').textContent = items.length ? `${items.length} ${items.length === 1 ? 'page' : 'pages'}` : '';
+      $('#gal-count').textContent = items.length ? `${items.length} ${items.length === 1 ? 'image' : 'images'}` : '';
       track.innerHTML = '';
       if (!items.length) {
         track.append(el('div', { class: 'gal-empty' }, 'Images will appear here soon.'));
