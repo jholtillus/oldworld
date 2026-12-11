@@ -1,6 +1,6 @@
 # Old World
 
-**An open-source website for chronicling a creative project in public**: a graphic novel, a comic, an album, a game, a book, anything made slowly over time.
+**An open-source website for chronicling a creative project in public**: an album, a game, a book, a film, a body of artwork, anything made slowly over time.
 
 Old World gives a creator a home on the web that they own. It combines a social-media-style update feed, long-form articles, a gallery, a community space for followers, email updates and an installable phone app, all in one small, self-hosted program. Readers don't need an account to look around. Followers can sign up by email to comment, like, and choose how often they hear from you.
 
@@ -29,9 +29,9 @@ Old World gives a creator a home on the web that they own. It combines a social-
 - **Update feed** with three kinds of posts: **Notes** (short posts with up to 12 swipeable images), **Videos** (YouTube), and **Articles** (magazine-style long reads with drop caps, pull quotes, figures and columns). All three names can be changed.
 - **Filters and a timeline**: visitors filter by post type and jump through time with a Google Photos-style timeline. On phones, the timeline lives in the menu.
 - **Pop-out columns**: posts, articles and menu pages open in a reading column over the feed, with a shareable link for each.
-- **Page Art gallery**: a horizontal, swipeable gallery that slides open above the feed.
+- **See It gallery**: a horizontal, swipeable gallery that slides open above the feed.
 - **Menu** with a dropdown and top-level pages (about pages, roadmap, support…), all editable.
-- **Header art and logo**, a **progress bar** ("Progress towards Issue #1"), an optional **countdown bar**, and a disabled-until-ready **crowdfunding** button.
+- **Header art and logo**, a **progress bar** ("Progress towards launch"), an optional **countdown bar**, and a disabled-until-ready **crowdfunding** button.
 - **Support page** with your shop button, a product carousel read automatically from your shop (Shopify, WooCommerce, Squarespace and most others), and an optional link to Ko-fi, Patreon or similar.
 - **Community**: a second feed where followers post questions and comments, with replies, likes, pinning and moderation. It has its own timeline.
 - **Comments, likes and sharing** on every post. Sharing includes a generated share image.
@@ -41,7 +41,7 @@ Old World gives a creator a home on the web that they own. It combines a social-
 - **Request a feature**: a footer link that drops suggestions into a review list in the back end.
 
 **Email**
-- **Follow along** sign-up with double opt-in. Followers choose "any day a new post is made", "weekly update" or "only when the book is ready".
+- **Follow along** sign-up with double opt-in. Followers choose "any day a new post is made", "weekly update" or "only when the project is ready".
 - **Daily and weekly digests** are sent automatically, plus **announcements** you write in the editor.
 - **Email template editor** with live preview: colors, header, wording, sign-off.
 - **Privacy built in**: addresses are encrypted at rest, every email has one-click unsubscribe, and there are no tracking pixels.
@@ -59,8 +59,8 @@ Old World gives a creator a home on the web that they own. It combines a social-
 |---|---|
 | ![Feed](docs/images/feed.webp) | ![Article in the reading column](docs/images/article.webp) |
 | The feed with filters and timeline | An article in the pop-out reading column |
-| ![Page Art gallery](docs/images/page-art.webp) | ![Support page](docs/images/support.webp) |
-| The Page Art gallery | The Support page with shop and product carousel |
+| ![See It gallery](docs/images/page-art.webp) | ![Support page](docs/images/support.webp) |
+| The See It gallery | The Support page with shop and product carousel |
 | ![Back end: posts](docs/images/admin-posts.webp) | ![Back end: colors](docs/images/admin-colors.webp) |
 | The back end's post list | Change every color, with a live preview |
 | ![Back end: email template](docs/images/admin-email-template.webp) | ![Back end: analytics](docs/images/admin-analytics.webp) |

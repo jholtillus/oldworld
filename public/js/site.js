@@ -757,7 +757,7 @@
   /* ---------------- Lightbox ---------------- */
   const Lightbox = (() => {
     // Full-screen viewer: every image sits side by side in a strip that follows the finger and snaps into
-    // place (like the Page Art gallery). Images are screen-sized, and the neighbours load ahead of time.
+    // place (like the See It gallery). Images are screen-sized, and the neighbours load ahead of time.
     const box = $('#lightbox');
     const track = $('#lb-track');
     const count = $('#lb-count');
@@ -1027,7 +1027,7 @@
 
 
 
-  /* ---------------- Page gallery ("Page Art") ---------------- */
+  /* ---------------- Image gallery ("See It") ---------------- */
   const Gallery = (() => {
     const wrap = $('#gallery');
     const track = $('#gal-track');
@@ -1035,7 +1035,7 @@
     const next = $('#gal-next');
     let items = null;
     wrap.inert = true;
-    $('#gal-title').textContent = S.gallery_label || 'Page Art';
+    $('#gal-title').textContent = S.gallery_label || 'See It';
 
     const isOpen = () => wrap.classList.contains('open');
     function arrows() {
@@ -1046,7 +1046,7 @@
       $('#gal-count').textContent = items.length ? `${items.length} ${items.length === 1 ? 'page' : 'pages'}` : '';
       track.innerHTML = '';
       if (!items.length) {
-        track.append(el('div', { class: 'gal-empty' }, 'Page art will appear here soon.'));
+        track.append(el('div', { class: 'gal-empty' }, 'Images will appear here soon.'));
         prev.hidden = next.hidden = true;
         return;
       }
@@ -1055,7 +1055,7 @@
       items.forEach((it, i) => {
         const fig = el('figure', { class: 'gal-item' });
         const b = el('button', { type: 'button', 'aria-label': `Open page ${i + 1}${it.caption ? `: ${it.caption}` : ''} full screen` });
-        b.append(responsive(el('img', { src: it.src, alt: it.caption || `Page art ${i + 1}`, loading: i < 3 ? 'eager' : 'lazy', decoding: 'async' }), '(max-width: 860px) 75vw, 1100px'));
+        b.append(responsive(el('img', { src: it.src, alt: it.caption || `Image ${i + 1}`, loading: i < 3 ? 'eager' : 'lazy', decoding: 'async' }), '(max-width: 860px) 75vw, 1100px'));
         b.addEventListener('click', () => { Track.event('gallery', it.caption || `Page ${i + 1}`); Lightbox.open(list, i); });
         fig.append(b);
         if (it.caption) fig.append(el('figcaption', {}, esc(it.caption)));
@@ -1348,7 +1348,7 @@
           <fieldset><legend>Email me</legend>
             ${opt('daily', 'Any day a new post is made', false)}
             ${opt('weekly', 'Weekly update', true)}
-            ${opt('book', 'Only when the book is ready', false)}
+            ${opt('book', 'Only when the project is ready', false)}
           </fieldset>
           <div class="follow-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
           <div class="follow-ts"></div>
@@ -1377,7 +1377,7 @@
       document.body.append(card);
       const form = $('.follow-form', card);
       const boxes = { daily: form.daily, weekly: form.weekly, book: form.book };
-      // "Only when the book is ready" can't be combined with the others.
+      // "Only when the project is ready" can't be combined with the others.
       boxes.book.addEventListener('change', () => { if (boxes.book.checked) { boxes.daily.checked = false; boxes.weekly.checked = false; } });
       [boxes.daily, boxes.weekly].forEach((b) => b.addEventListener('change', () => { if (b.checked) boxes.book.checked = false; }));
       $('.follow-close', card).addEventListener('click', () => close(true));

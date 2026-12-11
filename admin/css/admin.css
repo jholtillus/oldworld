@@ -151,7 +151,7 @@ code { font-size: 13px; }
 
 input[type=range] { accent-color: var(--accent); width: 100%; }
 
-/* Page gallery library */
+/* See It gallery library */
 .gal-admin { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; margin-top: 16px; }
 .gal-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; cursor: grab; position: relative; }
 .gal-card.dragging { opacity: .4; } .gal-card.over { outline: 3px solid var(--accent-2); }

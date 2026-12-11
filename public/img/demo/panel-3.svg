@@ -7,5 +7,5 @@
 <circle cx="570" cy="240" r="84" fill="#9cc7b4" fill-opacity=".18"/>
 <path d="M60 740 L320 530 L510 680 L760 544 L1140 740Z" fill="#9cc7b4" fill-opacity=".14"/>
 <text x="600" y="590" text-anchor="middle" font-family="Georgia, serif" font-size="120" fill="#9cc7b4" fill-opacity=".75">III</text>
-<text x="600" y="660" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="8" fill="#9cc7b4" fill-opacity=".6">PLACEHOLDER PANEL</text>
+<text x="600" y="660" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="8" fill="#9cc7b4" fill-opacity=".6">PLACEHOLDER IMAGE</text>
 </svg>

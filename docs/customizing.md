@@ -20,11 +20,11 @@ Most of Old World can be changed from the back end (`/admin`) without touching c
 
 | Card | What you can change |
 |---|---|
-| **Progress bar** | The label ("Progress towards Issue #1"), the percentage, and whether it's shown |
+| **Progress bar** | The label ("Progress towards launch"), the percentage, and whether it's shown |
 | **Header** | Header artwork (upload any wide image, at least 2,400 px across), its height and focal point, whether the logo and tagline appear over it, the **logo**, the **small logo**, logo alt text, **site title** and **tagline** |
 | **Profile shown next to posts** | Your name and profile picture beside each post |
 | **Countdown** | A bar under the menu counting down to a date (a launch, a crowdfunding campaign), with an optional button |
-| **Menu** | The dropdown button's label ("What is Old World?") and the gallery button's label ("Page Art") |
+| **Menu** | The dropdown button's label ("What is Old World?") and the gallery button's label ("See It") |
 | **Crowdfunding button** | The message shown while it's inactive, and the campaign link (adding a link activates the button) |
 | **Support the Project: shop** | Text above the shop button, the button text, the shop link, and the product carousel (it reads products from your shop automatically) |
 | **Support the Project: other support link** | An optional link such as Ko-fi, Patreon or PayPal |
@@ -96,7 +96,7 @@ const MENU = [
 ];
 ```
 
-- **Menu item kinds:** `dropdown` (a button with pages under it), `page` (opens a page in the reading column), `gallery` (opens the Page Art gallery), `crowdfunding` (the campaign button).
+- **Menu item kinds:** `dropdown` (a button with pages under it), `page` (opens a page in the reading column), `gallery` (opens the See It gallery), `crowdfunding` (the campaign button).
 - **Pages:** each `slug` refers to a page in the database. Add new pages to `DEFAULT_PAGES` in the same file, with a slug and title, and they're created on the next start. Their text is then edited in **Menu pages**.
 - **Renaming:** to rename a page, change its title in **Menu pages**; the menu follows. You don't need to change the slug, which only appears in links (`/#/page/the-story`).
 - **Removing a page:** take its slug out of `MENU` and `DEFAULT_PAGES`. The page itself stays in the database but is no longer shown.
@@ -188,7 +188,7 @@ After editing the back end's editor (`editor/editor.js`), rebuild it with `npm r
 - [ ] **Settings:** menu labels, progress bar, post-type names, shop link and label
 - [ ] **Colors:** adjust to your art
 - [ ] **Menu pages:** write your pages, including **Support the Project** and **Privacy**
-- [ ] **Page gallery:** add your page art
+- [ ] **See It gallery:** add your images
 - [ ] **Feed posts:** delete the demo posts
 - [ ] **Email template:** header, colors, wording; send yourself a test
 - [ ] **Replace the icons** in `public/img/`, and update `public/site.webmanifest`

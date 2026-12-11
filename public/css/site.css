@@ -171,7 +171,7 @@ button { font: inherit; color: inherit; }
   position: relative; overflow: hidden;
 } }
 
-/* ---------- Page gallery ("See the Pages") ---------- */
+/* ---------- Image gallery ("See It") ---------- */
 .gallery-wrap {
   overflow: hidden; max-height: 0; transition: max-height .7s cubic-bezier(.2,.8,.2,1), margin .7s;
   background: radial-gradient(1000px 500px at 50% 0%, #4f5747, var(--forest) 70%);
@@ -862,7 +862,7 @@ body.tld-open .tld { transform: none; }
 img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
 .lightbox, .car-slide, .gal-item, .hero { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
 
-/* Full-screen image viewer: a swipeable strip, like the Page Art gallery */
+/* Full-screen image viewer: a swipeable strip, like the See It gallery */
 .lightbox { display: block; }
 .lightbox[hidden] { display: none; }
 .lb-track { position: absolute; inset: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;

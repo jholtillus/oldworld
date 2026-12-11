@@ -1,6 +1,6 @@
 # Old World
 
-Open-source template for a personal site that chronicles a creative project (e.g. a graphic novel): a feed of notes, videos and articles, menu pages, a page-art gallery, a community with comments, follower emails, web push notifications, anonymous analytics and an installable app (PWA). "Old World" is the placeholder name throughout.
+Open-source template for a personal site that chronicles a creative project (an album, a game, a book, a body of artwork): a feed of notes, videos and articles, menu pages, an image gallery ("See It"), a community with comments, follower emails, web push notifications, anonymous analytics and an installable app (PWA). "Old World" is the placeholder name throughout.
 
 - Stack: Node 22.13+, Express 5, `node:sqlite`, sharp, sanitize-html, nodemailer, web-push. Plain JavaScript in the browser, no framework. TipTap editor bundled by esbuild on `npm install` (`npm run build`).
 - Run locally: `npm install`, `cp .env.example .env`, `npm run dev` → http://localhost:3000 and /admin.

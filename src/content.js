@@ -2,7 +2,7 @@
 
 const DEFAULT_SETTINGS = {
   site_title: 'Old World',
-  tagline: 'Chronicling the making of a graphic novel',
+  tagline: 'Chronicling the making of a creative project',
   header_image: '/img/header-placeholder.webp',
   header_height: 56, // percent of viewport height
   header_focus: '50% 50%', // CSS object-position for the artwork
@@ -16,18 +16,18 @@ const DEFAULT_SETTINGS = {
   author_avatar: '/img/avatar-default.png', // profile picture shown next to posts
   // Countdown bar under the menu (only shown when enabled and given a date)
   countdown_enabled: false,
-  countdown_label: 'Crowdfunding for Issue #1 opens in',
+  countdown_label: 'Crowdfunding opens in',
   countdown_target: '',
   countdown_done_text: '',
   countdown_link_url: '',
   countdown_link_label: '',
   main_menu_label: 'What is Old World?',
-  progress_label: 'Progress towards Issue #1',
+  progress_label: 'Progress towards launch',
   progress_percent: 18,
   progress_visible: true,
   type_labels: { video: 'Video', dispatch: 'Note', article: 'Article' },
   crowdfunding_enabled: false,
-  crowdfunding_message: 'Issue #1 is not yet crowdfunding.',
+  crowdfunding_message: 'Crowdfunding has not started yet.',
   crowdfunding_url: '',
   support_external_url: '',
   support_external_label: 'Support on another platform',
@@ -36,7 +36,7 @@ const DEFAULT_SETTINGS = {
   shop_url: '',
   shop_carousel_enabled: true, // product carousel on the Support page
   shop_feed_url: '', // shop the carousel reads products from (e.g. https://yourshop.com); empty = the shop link above
-  gallery_label: 'Page Art',
+  gallery_label: 'See It',
   footer_text: '© Old World. All rights reserved.',
   // Community
   comments_enabled: true,
@@ -106,7 +106,7 @@ const PRIVACY_HTML = `<p class="lede">If you sign up to follow Old World, this i
 <h3>How it is protected</h3>
 <p>Your address is encrypted before it is stored, and the key is kept separately from the database. It is never sold, shared or shown publicly.</p>
 <h3>What you will receive</h3>
-<p>Only the updates you chose, plus a single message when the book is ready. Every email has a link to change your choices or unsubscribe instantly.</p>
+<p>Only the updates you chose, plus a single message when the project is ready. Every email has a link to change your choices or unsubscribe instantly.</p>
 <h3>Removing your address</h3>
 <p>Unsubscribe from any email. To have your address deleted entirely, reply to any Old World email and ask.</p>
 <h3>Visitor statistics</h3>

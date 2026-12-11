@@ -414,7 +414,7 @@ function prefsForm(sub, t, msg = '') {
 ${sub.status === 'unsubscribed' ? '<p>You are currently <strong>unsubscribed</strong>. Choose an option and save to start following again.</p>' : '<p>Choose what you would like to receive.</p>'}
 ${msg}<form method="post" action="/email/manage"><input type="hidden" name="t" value="${E(t)}">
 <div class="opts">${box('daily')}${box('weekly')}${box('book')}</div>
-<p class="note">Everyone who follows also gets one email when the book is ready.</p>
+<p class="note">Everyone who follows also gets one email when the project is ready.</p>
 <button class="btn" type="submit">Save</button></form>
 ${sub.status !== 'unsubscribed' ? `<hr><form method="post" action="/email/unsubscribe"><input type="hidden" name="t" value="${E(t)}"><button class="btn quiet" type="submit">Unsubscribe from everything</button></form>` : ''}
 <script>document.querySelectorAll('input[type=checkbox]').forEach(function(c){c.addEventListener('change',function(){var b=document.querySelector('[name=book]');if(c===b&&b.checked){document.querySelector('[name=daily]').checked=false;document.querySelector('[name=weekly]').checked=false}else if(c!==b&&c.checked){b.checked=false}})})</script>`;
@@ -685,7 +685,7 @@ api.post('/password', (req, res) => {
   auth.login(res);
   res.json({ ok: true });
 });
-// Page-art library for the "Page Art" gallery
+// Image library for the "See It" gallery
 const safeSrc = (u) => (/^\/uploads\/[\w.-]+$/.test(String(u || '')) || /^https:\/\//.test(String(u || '')) ? String(u) : '');
 api.get('/gallery', (req, res) => res.json(galleryList()));
 api.post('/gallery', (req, res) => {
